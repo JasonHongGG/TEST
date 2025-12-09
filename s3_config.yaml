@@ -1,0 +1,9 @@
+aws:
+  region: us-east-1
+  access_key: AKIAIOSFODNN7EXAMPLE
+  secret_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+
+production:
+  # Do not commit this!
+  facebook_token: EAACEdEose0cBA1234567890abcdef1234567890abcdef
+  db_connection: postgres://user:Pass1234@db.prod.com/main

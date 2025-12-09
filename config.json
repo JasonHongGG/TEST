@@ -1,0 +1,12 @@
+{
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "user": "admin",
+    "password": "SuperSecretPassword!"
+  },
+  "api_keys": {
+    "google_gemini": "AIzaSyD-7n83h27x928374h29384729384723AB"
+  },
+  "logging": true
+}
